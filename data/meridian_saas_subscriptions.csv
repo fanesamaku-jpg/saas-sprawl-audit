@@ -1,0 +1,31 @@
+tool_name,category,department,monthly_cost_zar,licensed_seats,active_users_30d,last_login_days_ago,auto_renew
+Slack,Communication,Company-wide,3200,45,44,7,True
+Microsoft Teams,Communication,Company-wide,2100,45,6,31,True
+Asana,Project Management,Operations,2800,30,23,6,True
+Monday.com,Project Management,Marketing,3400,25,1,75,False
+Trello,Project Management,Design,850,15,0,154,False
+Figma,Design,Design,4200,12,11,8,True
+Adobe Creative Cloud,Design,Design,6800,10,3,61,True
+Salesforce,CRM,Sales,8900,18,14,1,True
+HubSpot,CRM,Marketing,5200,12,0,192,True
+Zoom,Communication,Company-wide,1800,45,29,8,True
+Google Workspace,Productivity,Company-wide,4500,45,44,1,True
+Notion,Productivity,Company-wide,1600,40,20,8,True
+Confluence,Productivity,Engineering,2200,20,0,154,False
+Jira,Dev Tools,Engineering,3100,15,12,6,True
+GitHub,Dev Tools,Engineering,2400,15,13,5,True
+GitLab,Dev Tools,Engineering,1900,8,0,140,False
+Datadog,Analytics,Engineering,5600,8,6,8,False
+Google Analytics 360,Analytics,Marketing,3800,6,1,31,True
+Mixpanel,Analytics,Marketing,2900,6,0,94,True
+BambooHR,HR,HR,2600,45,26,9,True
+Greenhouse,HR,HR,3200,5,0,50,False
+Canva Pro,Design,Marketing,950,20,13,2,True
+Mailchimp,Marketing,Marketing,1400,8,3,62,True
+ActiveCampaign,Marketing,Marketing,2100,6,0,88,True
+Zendesk,Support,Support,4100,10,8,7,True
+Intercom,Support,Support,3600,8,0,87,True
+1Password,Security,Company-wide,1200,45,42,5,True
+LastPass,Security,Operations,900,15,2,181,True
+Loom,Communication,Company-wide,750,25,8,23,True
+Calendly,Productivity,Sales,600,20,15,4,True
